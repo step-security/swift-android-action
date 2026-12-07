@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "reimplemented",
+  "action_type": "composite",
+  "upstream": {
+    "repository": "skiptools/swift-android-action",
+    "synced_tag": "v2.9.5",
+    "synced_commit": "2044b79660f201ccef8cbce62877e4ec5409f9c8",
+    "archived": false
+  }
+}
